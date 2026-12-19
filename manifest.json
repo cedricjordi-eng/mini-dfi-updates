@@ -1,11 +1,11 @@
 {
   "product": "mini-dfi",
   "hardware": "ESP32-S3-Touch-LCD-5B",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "size": 1576960,
-  "sha256": "b39612ad7eb163dd3a5f09c37091b23530718c560f2af5e71449dd1ccd512c42",
-  "url": "https://cedricjordi-eng.github.io/mini-dfi-updates/firmware/mini-dfi-1.1.1-signed.bin",
-  "release_id": "1.1.1-local-unapproved",
-  "approved": false,
-  "signature": "Q56TfToL5R43GYLQb8oMhh/TwT10pRsVb1vE+B1UDV2cg4GoBr4EmMRgp0INY9K2ZSdOfG3UULce697nZ6uYv00DZsGCW8k5uBT72s748pCcgLSdyWYX1KIEjodxmhp55nUw4OJylWfjBkUz87WVlMKCTetFBcH4fhXVBdU2VpgH1YXAVUEqy/KU+JwlLLeaM4GhfulpGl6OXjl5IlM2xZS2rCLmW+/sdwFelB6aQjLIpgPeeoNYv9hTCMiCceDxUyz1qYNMr0XUQahKSJJxG6VNN4OjFepZ1H+zGb28KPcIBNS2RERCYtiuFoCMWlRL61dfALclJGbZMdIRSmh2AfnyxAucfQTiP4OLg5BA7WBP4Og3EP9kfKtzupHU1efPL7ly+8BhmXU7S6cqGVEPgaOwrv1aXrAXgyLYfN46Yf2QRoF9vMgEf7FiJuOXIUTvHU6DXKhc02Pv09eQzlGjMr+i6vnn4VGmsLaViey5cGKOgfA5HlaAgTNTxaUwFAQp"
+  "sha256": "2fb3c15214d1424a0b11c3fc45f22fd632d708e91a4d57682f8b90b671a3ba63",
+  "url": "https://cedricjordi-eng.github.io/mini-dfi-updates/firmware/mini-dfi-1.1.2-signed.bin",
+  "release_id": "1.1.2-local",
+  "approved": true,
+  "signature": "ccWAqCZZx2E3V46o1Mh5+wPbQzpPCJ8vu8VWyV706qVLtQIi9KTs+SYG0dQhBK2guhuc1DhMFFxO+yOILNnesikCxkYoJU8RjnsssCVLWGz0LtaNnHswLe8LSMKqBYNiMpWlzkCbbuzknYkoUax9oYR/by8gPm8CpX7h3K+J+qGKkYnQMpm4Gm1N0DN9dodMhtdCOGNnoyOpOq8RMNbIi/eowWEUocIn2JVVcr/jyYDJy/628/SEPfsd/xp7FLaYrUEq7FcOG6NaLksuoNn2kcgSIXj6wtqKNaLHSgzFEORyhm9IdS4oM2wbkWmCHra6O+wwGt1EuajNz0m3PYYP0U96elPq6EY+csO2OpmQHDB6+FMu/I3X+Ti9MSeEQYliJXYdw4uOr+uVcaxVWzdXWFJQFwA7tLmyVSrwwRKDGUAbu7jRRMUbBEEDax88n78IYyyR8tl62a505I66DXHDJt8Aa/mZb2sy+U+nw5NMzYE9CE4y+zNeNVk5TV9dEFhE"
 }
