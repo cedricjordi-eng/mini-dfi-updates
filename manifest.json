@@ -1,0 +1,11 @@
+{
+  "product": "mini-dfi",
+  "hardware": "ESP32-S3-Touch-LCD-5B",
+  "version": "1.1.1",
+  "size": 1576960,
+  "sha256": "b39612ad7eb163dd3a5f09c37091b23530718c560f2af5e71449dd1ccd512c42",
+  "url": "https://cedricjordi-eng.github.io/mini-dfi-updates/firmware/mini-dfi-1.1.1-signed.bin",
+  "release_id": "1.1.1-local-unapproved",
+  "approved": false,
+  "signature": "Q56TfToL5R43GYLQb8oMhh/TwT10pRsVb1vE+B1UDV2cg4GoBr4EmMRgp0INY9K2ZSdOfG3UULce697nZ6uYv00DZsGCW8k5uBT72s748pCcgLSdyWYX1KIEjodxmhp55nUw4OJylWfjBkUz87WVlMKCTetFBcH4fhXVBdU2VpgH1YXAVUEqy/KU+JwlLLeaM4GhfulpGl6OXjl5IlM2xZS2rCLmW+/sdwFelB6aQjLIpgPeeoNYv9hTCMiCceDxUyz1qYNMr0XUQahKSJJxG6VNN4OjFepZ1H+zGb28KPcIBNS2RERCYtiuFoCMWlRL61dfALclJGbZMdIRSmh2AfnyxAucfQTiP4OLg5BA7WBP4Og3EP9kfKtzupHU1efPL7ly+8BhmXU7S6cqGVEPgaOwrv1aXrAXgyLYfN46Yf2QRoF9vMgEf7FiJuOXIUTvHU6DXKhc02Pv09eQzlGjMr+i6vnn4VGmsLaViey5cGKOgfA5HlaAgTNTxaUwFAQp"
+}
